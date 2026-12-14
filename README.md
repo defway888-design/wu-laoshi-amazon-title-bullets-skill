@@ -1,6 +1,6 @@
 # 跨境吴老师 Amazon 标题与商品亮点优化 Skill
 
-这是一个面向 Amazon 美国站运营的 Codex Skill，用于基于卖家精灵 MCP 读取 ASIN 信息，并生成符合亚马逊新标题规则的 Listing 标题与商品亮点。
+这是一个面向 Amazon 美国站运营、可由支持所需工具的 AI Agent 执行的 Skill，用于基于卖家精灵 MCP 读取 ASIN 信息，并生成符合亚马逊新标题规则的 Listing 标题与商品亮点。
 
 ## 适用场景
 
@@ -16,7 +16,7 @@
 
 本 Skill 必须配合卖家精灵 MCP 使用。
 
-如果 Codex 未检测到卖家精灵 MCP，本 Skill 会提示你先完成 MCP 配置。
+如果当前 AI Agent 未检测到卖家精灵 MCP，本 Skill 会提示你先完成 MCP 配置。
 
 购买卖家精灵 MCP 时，可输入折扣码：
 
@@ -30,17 +30,19 @@ KJWLS
 
 本仓库为**公开仓库**，无需提交 GitHub 用户名或接受私有仓库邀请；不要在对话中提供密码或访问令牌。
 
-点击下方代码块的复制按钮，将整段指令发送给 Codex：
+点击下方代码块的复制按钮，将整段指令发送给你使用的 AI Agent：
 
 ```text
 请从 https://github.com/defway888-design/wu-laoshi-amazon-title-bullets-skill 安装跨境吴老师 Amazon 标题与商品亮点优化 Skill。
 ```
 
+若当前平台不支持原生 Skill 安装，可将仓库完整文件载入该平台的项目规则、知识库或文件上下文；执行时须能读取 `SKILL.md` 及其引用资源，并具备本 Skill 要求的数据接口或工具。
+
 安装后按当前平台提示刷新或重新加载 Skill；只有当前客户端未识别新 Skill 时才重启。
 
 ## 启动方式
 
-安装后，在 Codex 中输入类似指令：
+安装后，向当前 AI Agent 发送类似指令：
 
 ```text
 吴老师标题优化
